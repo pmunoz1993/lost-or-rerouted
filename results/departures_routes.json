@@ -1,0 +1,500 @@
+{
+ "A": {
+  "all": {
+   "no recorded intermediary": {
+    "excess_over_relay_flow": {
+     "value": -0.01575244358387655,
+     "ci": [
+      -0.3141730093170637,
+      0.31916641970817855
+     ],
+     "sd": 0.1642005770952612
+    },
+    "ratio_to_expected": {
+     "value": 0.9988348753862771,
+     "ci": [
+      0.9776061479270498,
+      1.0231802103793701
+     ],
+     "sd": 0.011743801477762956
+    },
+    "share_of_other_routes": 0.5760280354622562,
+    "share_of_other_routes_expected": 0.5820780755369426
+   },
+   "accounts already used": {
+    "excess_over_relay_flow": {
+     "value": 0.08534942077460816,
+     "ci": [
+      -0.11959721741102945,
+      0.28942104968264204
+     ],
+     "sd": 0.10643862581916275
+    },
+    "ratio_to_expected": {
+     "value": 1.01035261362376,
+     "ci": [
+      0.984536386075005,
+      1.0322930282191856
+     ],
+     "sd": 0.012232609779617785
+    },
+    "share_of_other_routes": 0.3553022102248592,
+    "share_of_other_routes_expected": 0.35494107311268436
+   },
+   "accounts new to the receiver": {
+    "excess_over_relay_flow": {
+     "value": 0.1470109238732591,
+     "ci": [
+      0.06642953245961775,
+      0.24162342977738324
+     ],
+     "sd": 0.04507657920399509
+    },
+    "ratio_to_expected": {
+     "value": 1.1004955347634156,
+     "ci": [
+      1.0530657670897219,
+      1.1484582513051578
+     ],
+     "sd": 0.02419169935641814
+    },
+    "share_of_other_routes": 0.06866975431288452,
+    "share_of_other_routes_expected": 0.06298085135037301
+   },
+   "known routes together": {
+    "excess_over_relay_flow": {
+     "value": 0.06959697719073162,
+     "ci": [
+      -0.25637339883004256,
+      0.4283627945202913
+     ],
+     "sd": 0.17533365723728866
+    }
+   },
+   "three together": {
+    "excess_over_relay_flow": {
+     "value": 0.2166079010639907,
+     "ci": [
+      -0.1127447138279746,
+      0.6152553857540265
+     ],
+     "sd": 0.18388016671745025
+    }
+   }
+  },
+  "only through the relay": {
+   "no recorded intermediary": {
+    "excess_over_relay_flow": {
+     "value": 0.07039643727786093,
+     "ci": [
+      -0.042545718921627805,
+      0.21636324526149478
+     ],
+     "sd": 0.06289873424516992
+    },
+    "ratio_to_expected": {
+     "value": 1.059587609016372,
+     "ci": [
+      0.9711001332639932,
+      1.1658081382882346
+     ],
+     "sd": 0.04963278245435399
+    },
+    "share_of_other_routes": 0.334945364390438,
+    "share_of_other_routes_expected": 0.3278290617814121
+   },
+   "accounts already used": {
+    "excess_over_relay_flow": {
+     "value": 0.0036548656676663963,
+     "ci": [
+      -0.08405509392891966,
+      0.11042425123730333
+     ],
+     "sd": 0.05337183459498652
+    },
+    "ratio_to_expected": {
+     "value": 1.0020562018626982,
+     "ci": [
+      0.9330049316659988,
+      1.047231713332047
+     ],
+     "sd": 0.030283677271028375
+    },
+    "share_of_other_routes": 0.4765847387591442,
+    "share_of_other_routes_expected": 0.4932401272140583
+   },
+   "accounts new to the receiver": {
+    "excess_over_relay_flow": {
+     "value": 0.05955704819255502,
+     "ci": [
+      -0.06104753385739074,
+      0.2110471628902662
+     ],
+     "sd": 0.07627224464781193
+    },
+    "ratio_to_expected": {
+     "value": 1.0923635814110466,
+     "ci": [
+      0.882674645026327,
+      1.2648962337404237
+     ],
+     "sd": 0.10261955553881479
+    },
+    "share_of_other_routes": 0.1884698968504178,
+    "share_of_other_routes_expected": 0.17893081100452962
+   },
+   "known routes together": {
+    "excess_over_relay_flow": {
+     "value": 0.07405130294552734,
+     "ci": [
+      -0.05163214643829832,
+      0.2915730047082542
+     ],
+     "sd": 0.0874907793648105
+    }
+   },
+   "three together": {
+    "excess_over_relay_flow": {
+     "value": 0.13360835113808237,
+     "ci": [
+      -0.08598811557416643,
+      0.4642194298467528
+     ],
+     "sd": 0.14767302042854388
+    }
+   }
+  }
+ },
+ "L": {
+  "all": {
+   "no recorded intermediary": {
+    "excess_over_relay_flow": {
+     "value": 0.07383117048392537,
+     "ci": [
+      -0.43588770263776655,
+      0.5919081385459914
+     ],
+     "sd": 0.25333637931612785
+    },
+    "ratio_to_expected": {
+     "value": 1.0065172445695787,
+     "ci": [
+      0.9680580011627457,
+      1.0465440266091102
+     ],
+     "sd": 0.01980918353240723
+    },
+    "share_of_other_routes": 0.5843745119764224,
+    "share_of_other_routes_expected": 0.5843935515633101
+   },
+   "accounts already used": {
+    "excess_over_relay_flow": {
+     "value": -0.08310122814053958,
+     "ci": [
+      -0.45743635093034735,
+      0.2198563413265404
+     ],
+     "sd": 0.16896443240933404
+    },
+    "ratio_to_expected": {
+     "value": 0.9878722620221869,
+     "ci": [
+      0.9448602262837431,
+      1.0282084986493278
+     ],
+     "sd": 0.021576801346493254
+    },
+    "share_of_other_routes": 0.34691472881986923,
+    "share_of_other_routes_expected": 0.3534738719943543
+   },
+   "accounts new to the receiver": {
+    "excess_over_relay_flow": {
+     "value": 0.13624386502069888,
+     "ci": [
+      0.024013452300508137,
+      0.3231002175232146
+     ],
+     "sd": 0.07548620824777671
+    },
+    "ratio_to_expected": {
+     "value": 1.1131168422564575,
+     "ci": [
+      1.022468958383717,
+      1.2146281350606036
+     ],
+     "sd": 0.048905796707081485
+    },
+    "share_of_other_routes": 0.06871075920370835,
+    "share_of_other_routes_expected": 0.06213257644233566
+   },
+   "known routes together": {
+    "excess_over_relay_flow": {
+     "value": -0.009270057656614206,
+     "ci": [
+      -0.6979827643593627,
+      0.5829776639676295
+     ],
+     "sd": 0.3215073201179015
+    }
+   },
+   "three together": {
+    "excess_over_relay_flow": {
+     "value": 0.12697380736408467,
+     "ci": [
+      -0.5910806659719392,
+      0.8127933179487292
+     ],
+     "sd": 0.34978927775329655
+    }
+   }
+  },
+  "only through the relay": {
+   "no recorded intermediary": {
+    "excess_over_relay_flow": {
+     "value": 0.039452781079239885,
+     "ci": [
+      -0.14895075840632221,
+      0.27762727119248287
+     ],
+     "sd": 0.10007872726245409
+    },
+    "ratio_to_expected": {
+     "value": 1.0461151944088918,
+     "ci": [
+      0.8607100656750853,
+      1.2052499774506615
+     ],
+     "sd": 0.08796939876813738
+    },
+    "share_of_other_routes": 0.35858008822876003,
+    "share_of_other_routes_expected": 0.3692651622032973
+   },
+   "accounts already used": {
+    "excess_over_relay_flow": {
+     "value": 0.05219734619030719,
+     "ci": [
+      -0.022011554472348642,
+      0.20983281250968558
+     ],
+     "sd": 0.05637573272665473
+    },
+    "ratio_to_expected": {
+     "value": 1.0487283436095312,
+     "ci": [
+      0.9858006525212665,
+      1.1103641365962222
+     ],
+     "sd": 0.03208513848153249
+    },
+    "share_of_other_routes": 0.45009362404392395,
+    "share_of_other_routes_expected": 0.4623507135231136
+   },
+   "accounts new to the receiver": {
+    "excess_over_relay_flow": {
+     "value": 0.08741263818230363,
+     "ci": [
+      0.011437681202627887,
+      0.3206500027438657
+     ],
+     "sd": 0.08634964549579793
+    },
+    "ratio_to_expected": {
+     "value": 1.2240669709037848,
+     "ci": [
+      1.0392754123196077,
+      1.4319689413308927
+     ],
+     "sd": 0.098318600373803
+    },
+    "share_of_other_routes": 0.191326287727316,
+    "share_of_other_routes_expected": 0.16838412427358915
+   },
+   "known routes together": {
+    "excess_over_relay_flow": {
+     "value": 0.09165012726954708,
+     "ci": [
+      -0.0929968245397987,
+      0.40411094991140317
+     ],
+     "sd": 0.1202527082123013
+    }
+   },
+   "three together": {
+    "excess_over_relay_flow": {
+     "value": 0.1790627654518507,
+     "ci": [
+      -0.03561835378952647,
+      0.6900960802170334
+     ],
+     "sd": 0.18666289089278684
+    }
+   }
+  }
+ },
+ "placebo": {
+  "all": {
+   "no recorded intermediary": {
+    "excess_over_relay_flow": {
+     "value": -0.24597561033922546,
+     "ci": [
+      -0.5937776718093357,
+      0.10899901162376903
+     ],
+     "sd": 0.1801360780181395
+    },
+    "ratio_to_expected": {
+     "value": 0.9834073855934474,
+     "ci": [
+      0.9610698174029124,
+      1.0073487434880846
+     ],
+     "sd": 0.01197713801933856
+    },
+    "share_of_other_routes": 0.5683096244110307,
+    "share_of_other_routes_expected": 0.5739934937045315
+   },
+   "accounts already used": {
+    "excess_over_relay_flow": {
+     "value": 0.0015750980326452245,
+     "ci": [
+      -0.21078936661090125,
+      0.20206749404448643
+     ],
+     "sd": 0.10736772877494628
+    },
+    "ratio_to_expected": {
+     "value": 1.0001681181950166,
+     "ci": [
+      0.9778415920395098,
+      1.0213418895249442
+     ],
+     "sd": 0.011324506410341769
+    },
+    "share_of_other_routes": 0.36529202965792484,
+    "share_of_other_routes_expected": 0.3627626903016897
+   },
+   "accounts new to the receiver": {
+    "excess_over_relay_flow": {
+     "value": 0.0698837233129807,
+     "ci": [
+      0.016209793063666066,
+      0.12827813043707645
+     ],
+     "sd": 0.02873005263735706
+    },
+    "ratio_to_expected": {
+     "value": 1.0427846233141647,
+     "ci": [
+      1.0099558878272634,
+      1.0741639415293938
+     ],
+     "sd": 0.016543474493731836
+    },
+    "share_of_other_routes": 0.06639834593104442,
+    "share_of_other_routes_expected": 0.0632438159937789
+   },
+   "known routes together": {
+    "excess_over_relay_flow": {
+     "value": -0.24440051230658025,
+     "ci": [
+      -0.673887901793975,
+      0.14649169090677133
+     ],
+     "sd": 0.20784317192363128
+    }
+   },
+   "three together": {
+    "excess_over_relay_flow": {
+     "value": -0.17451678899359954,
+     "ci": [
+      -0.6009598002428087,
+      0.22644591467132344
+     ],
+     "sd": 0.21135480997361672
+    }
+   }
+  },
+  "only through the relay": {
+   "no recorded intermediary": {
+    "excess_over_relay_flow": {
+     "value": 0.011880676811547461,
+     "ci": [
+      -0.08558903483098353,
+      0.12647965373346012
+     ],
+     "sd": 0.052623546866386976
+    },
+    "ratio_to_expected": {
+     "value": 1.0068486456778472,
+     "ci": [
+      0.9498396350181757,
+      1.0686735264174938
+     ],
+     "sd": 0.030022155393695047
+    },
+    "share_of_other_routes": 0.3415840658313073,
+    "share_of_other_routes_expected": 0.33518320912793453
+   },
+   "accounts already used": {
+    "excess_over_relay_flow": {
+     "value": -0.10943974391986247,
+     "ci": [
+      -0.22264892553010598,
+      -0.019408068038386548
+     ],
+     "sd": 0.051067792302319254
+    },
+    "ratio_to_expected": {
+     "value": 0.9586465606714754,
+     "ci": [
+      0.9176339339712035,
+      0.9928267235634257
+     ],
+     "sd": 0.019067342488011587
+    },
+    "share_of_other_routes": 0.49615672339629696,
+    "share_of_other_routes_expected": 0.5113393366271511
+   },
+   "accounts new to the receiver": {
+    "excess_over_relay_flow": {
+     "value": 0.03535738572161613,
+     "ci": [
+      -0.017291362906641832,
+      0.08339111796225786
+     ],
+     "sd": 0.02523556147839457
+    },
+    "ratio_to_expected": {
+     "value": 1.0445124327238333,
+     "ci": [
+      0.9781710915546542,
+      1.1061594913742376
+     ],
+     "sd": 0.03195505196561601
+    },
+    "share_of_other_routes": 0.16225921077239575,
+    "share_of_other_routes_expected": 0.15347745424491424
+   },
+   "known routes together": {
+    "excess_over_relay_flow": {
+     "value": -0.09755906710831501,
+     "ci": [
+      -0.24818803056694835,
+      0.04753763426924024
+     ],
+     "sd": 0.07683168986460666
+    }
+   },
+   "three together": {
+    "excess_over_relay_flow": {
+     "value": -0.062201681386698876,
+     "ci": [
+      -0.24498840309614545,
+      0.1076720233567693
+     ],
+     "sd": 0.09124877084130326
+    }
+   }
+  }
+ }
+}

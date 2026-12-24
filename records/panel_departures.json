@@ -1,0 +1,154 @@
+{
+ "design": {
+  "def_weeks": [
+   -26,
+   -4
+  ],
+  "pre_weeks": [
+   -4,
+   0
+  ],
+  "post_weeks": [
+   0,
+   12
+  ],
+  "min_def": 10,
+  "k_alive": 3,
+  "k_later": 2,
+  "gap_later_weeks": 16,
+  "late_by_others": 10
+ },
+ "relay_busy_for_others": {
+  "before": {
+   "L": 64291,
+   "T": 36246
+  },
+  "kept": {
+   "L": 60978,
+   "T": 35658
+  }
+ },
+ "treated_events_by_month": {
+  "2025-07": 177,
+  "2025-08": 1278,
+  "2025-09": 1729,
+  "2025-10": 2500,
+  "2025-11": 2528,
+  "2025-12": 2499,
+  "2026-01": 3514,
+  "2026-02": 2519,
+  "2026-03": 3125,
+  "2026-04": 4127,
+  "2026-05": 4704,
+  "2026-06": 3745,
+  "2026-07": 3213
+ },
+ "placebo_events_by_month": {
+  "2025-08": 2789,
+  "2025-09": 5398,
+  "2025-10": 7357,
+  "2025-11": 8306,
+  "2025-12": 8116,
+  "2026-01": 7512,
+  "2026-02": 6275,
+  "2026-03": 5282,
+  "2026-04": 4567,
+  "2026-05": 3667,
+  "2026-06": 1709
+ },
+ "controls_considered": {
+  "L|alive": {
+   "n": 501224,
+   "there_12_weeks_later": 501224,
+   "and_busy": 468685
+  },
+  "L|not_found": {
+   "n": 13980,
+   "there_12_weeks_later": 5523,
+   "and_busy": 5041
+  },
+  "L|deactivated": {
+   "n": 9603,
+   "there_12_weeks_later": 5942,
+   "and_busy": 5495
+  },
+  "L|takedown": {
+   "n": 9203,
+   "there_12_weeks_later": 4010,
+   "and_busy": 3828
+  },
+  "L|unseen": {
+   "n": 264,
+   "there_12_weeks_later": 78,
+   "and_busy": 14
+  },
+  "L|unknown": {
+   "n": 136,
+   "there_12_weeks_later": 115,
+   "and_busy": 98
+  },
+  "T|alive": {
+   "n": 297760,
+   "there_12_weeks_later": 297760,
+   "and_busy": 274039
+  },
+  "T|not_found": {
+   "n": 9826,
+   "there_12_weeks_later": 2747,
+   "and_busy": 2453
+  },
+  "T|takedown": {
+   "n": 6680,
+   "there_12_weeks_later": 2492,
+   "and_busy": 2377
+  },
+  "T|deactivated": {
+   "n": 5931,
+   "there_12_weeks_later": 2999,
+   "and_busy": 2689
+  },
+  "T|unseen": {
+   "n": 212,
+   "there_12_weeks_later": 37,
+   "and_busy": 4
+  },
+  "T|unknown": {
+   "n": 86,
+   "there_12_weeks_later": 71,
+   "and_busy": 62
+  }
+ },
+ "events": {
+  "A": 102023,
+  "B": 173035,
+  "L": 60978,
+  "T": 35658
+ },
+ "controls_that_disappear_later": {
+  "A": 3006,
+  "B": 5485
+ },
+ "sources_by_state": {
+  "alive": 7568214,
+  "not_found": 183558,
+  "takedown": 177578,
+  "deactivated": 143093,
+  "unseen": 22234,
+  "unknown": 1899
+ },
+ "sources_kept": 6520321,
+ "sources_shared_with_other_vanished_relay": 1100264,
+ "rows": {
+  "events": 371694,
+  "ea": 6520321,
+  "eaw": 27724124,
+  "tot": 3348025,
+  "vf": 5454249
+ },
+ "events_with_kept_sources": {
+  "A": 99350,
+  "B": 169217,
+  "L": 59974,
+  "T": 34777
+ }
+}

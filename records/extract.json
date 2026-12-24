@@ -1,0 +1,46 @@
+{
+ "accounts_known": 9919243,
+ "accounts_by_status": {
+  "outside|-": 6683260,
+  "outside_bio|-": 1181605,
+  "done|-": 1010478,
+  "gone|takedown": 563303,
+  "gone|not_found": 328853,
+  "gone|deactivated": 85125,
+  "gone|-": 23419,
+  "error|not_found": 17251,
+  "error|takedown": 11636,
+  "error|deactivated": 7536,
+  "gone|alive": 3041,
+  "error|-": 1355,
+  "done|alive": 801,
+  "outside|alive": 536,
+  "done|takedown": 353,
+  "error|alive": 343,
+  "outside_bio|alive": 264,
+  "done|deactivated": 83,
+  "done|not_found": 1
+ },
+ "accounts_by_class": {
+  "alive": 8880328,
+  "takedown": 575292,
+  "not_found": 346105,
+  "deactivated": 92744,
+  "unknown": 24774
+ },
+ "downloads_first_last_utc": [
+  "2026-10-18 11:07",
+  "2026-10-27 04:29"
+ ],
+ "dated_takedown_relays": 46416,
+ "reposts_through_dated_takedown_relays": 2918863,
+ "pairs_with_min": 43990,
+ "receivers": 19900,
+ "reposts_of_receivers": 299110772,
+ "receivers_found": 19900,
+ "of_which_with_via": 105524727,
+ "first_last_repost_utc": [
+  "2025-05-30 00:00",
+  "2026-10-14 23:59"
+ ]
+}

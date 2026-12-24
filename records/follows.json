@@ -1,0 +1,10 @@
+{
+ "takedowns": {
+  "event_sources": 2277907,
+  "followed_at_download": 618052
+ },
+ "departures": {
+  "event_sources": 6520321,
+  "followed_at_download": 1485774
+ }
+}

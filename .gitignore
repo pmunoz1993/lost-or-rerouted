@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+input/
+work/
+results/draws/
+paper/numbers.tex
+paper/numbers.json
+paper/figures/

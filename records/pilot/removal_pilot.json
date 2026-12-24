@@ -1,0 +1,64 @@
+{
+ "transmissions_through_vanished_accounts": 9750277,
+ "receivers_involved": 214777,
+ "by_reason": {
+  "not_found": {
+   "relays": 47747,
+   "transmissions": 3539052,
+   "relays_100+": 4427,
+   "relays_1000+": 563,
+   "relays_with_takedown_label_date": 176
+  },
+  "takedown": {
+   "relays": 46804,
+   "transmissions": 3518301,
+   "relays_100+": 2839,
+   "relays_1000+": 418,
+   "relays_with_takedown_label_date": 46416
+  },
+  "deactivated": {
+   "relays": 16659,
+   "transmissions": 2692924,
+   "relays_100+": 2442,
+   "relays_1000+": 456,
+   "relays_with_takedown_label_date": 4
+  }
+ },
+ "relays_100+_children_and_20+_receivers": {
+  "takedown": 2755,
+  "deactivated": 2269,
+  "not_found": 4007
+ },
+ "dyads_receiver_relay_with_10+_transmissions": {
+  "not_found": 60916,
+  "takedown": 54914,
+  "deactivated": 46590
+ },
+ "takedown_days_from_last_child_to_label_quantiles_10_25_50_75_90": [
+  0.0,
+  0.1,
+  0.5,
+  2.4,
+  6.6
+ ],
+ "takedown_relays_100+_dated": 2661,
+ "last_child_month_of_relays_100+": {
+  "2025-06": 51,
+  "2025-07": 180,
+  "2025-08": 376,
+  "2025-09": 463,
+  "2025-10": 511,
+  "2025-11": 519,
+  "2025-12": 469,
+  "2026-01": 635,
+  "2026-02": 522,
+  "2026-03": 606,
+  "2026-04": 614,
+  "2026-05": 659,
+  "2026-06": 770,
+  "2026-07": 846,
+  "2026-08": 824,
+  "2026-09": 782,
+  "2026-10": 881
+ }
+}

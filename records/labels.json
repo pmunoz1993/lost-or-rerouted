@@ -1,0 +1,156 @@
+{
+ "label_rows": 82078,
+ "relays_with_any_label": {
+  "not_found": 5585,
+  "takedown": 46779,
+  "deactivated": 1657
+ },
+ "relays": {
+  "takedown": 46804,
+  "deactivated": 16659,
+  "not_found": 47747
+ },
+ "labelers": 1,
+ "values_on_taken_down_relays": {
+  "!takedown": 46416,
+  "needs-review": 17197,
+  "needs-review (negated)": 6824,
+  "!suspend (negated)": 1414,
+  "spam": 1214,
+  "!takedown (negated)": 335,
+  "spam (negated)": 184,
+  "rude": 128,
+  "!hide (negated)": 62,
+  "!suspend": 54,
+  "rude (negated)": 42,
+  "!warn": 41,
+  "intolerant": 27,
+  "!hide": 22,
+  "sexual": 13,
+  "impersonation": 12,
+  "porn": 11,
+  "intolerant (negated)": 8,
+  "porn (negated)": 6,
+  "sensitive": 5,
+  "sexual-figurative": 5,
+  "sexual (negated)": 4,
+  "nudity": 4,
+  "impersonation (negated)": 3,
+  "self-harm (negated)": 3
+ },
+ "undated": {
+  "relays": 388,
+  "transmissions": 657438,
+  "with_any_label": 363,
+  "values": {
+   "!takedown (negated)": 226,
+   "!suspend (negated)": 115,
+   "needs-review (negated)": 60,
+   "needs-review": 54,
+   "!suspend": 51,
+   "spam": 12,
+   "spam (negated)": 4,
+   "intolerant": 2,
+   "sensitive": 1,
+   "sexual-figurative": 1,
+   "rude": 1
+  },
+  "children_quantiles": [
+   72.5,
+   4754.500000000002,
+   21010.029999999988,
+   84657.0
+  ],
+  "last_child_month": {
+   "2025-11": 1,
+   "2026-02": 2,
+   "2026-05": 4,
+   "2026-06": 2,
+   "2026-08": 5,
+   "2026-09": 7,
+   "2026-10": 157
+  }
+ },
+ "dated_gap_days_last_child_to_label_by_children": {
+  "100-999": [
+   0.02,
+   0.56,
+   7.05,
+   69.64
+  ],
+  "10-99": [
+   0.03,
+   0.76,
+   12.75,
+   161.88
+  ],
+  "1000+": [
+   0.0,
+   0.22,
+   3.7,
+   22.4
+  ]
+ },
+ "labels_before_takedown": {
+  "needs-review": {
+   "relays": 16972,
+   "median_days_before": 1.0
+  },
+  "spam": {
+   "relays": 1194,
+   "median_days_before": 4.7
+  },
+  "rude": {
+   "relays": 127,
+   "median_days_before": 61.0
+  },
+  "!warn": {
+   "relays": 41,
+   "median_days_before": 1.1
+  },
+  "intolerant": {
+   "relays": 25,
+   "median_days_before": 49.9
+  },
+  "!hide": {
+   "relays": 22,
+   "median_days_before": 0.0
+  },
+  "impersonation": {
+   "relays": 12,
+   "median_days_before": 47.8
+  },
+  "porn": {
+   "relays": 11,
+   "median_days_before": 14.7
+  },
+  "sexual": {
+   "relays": 10,
+   "median_days_before": 144.0
+  },
+  "nudity": {
+   "relays": 4,
+   "median_days_before": 61.4
+  },
+  "sexual-figurative": {
+   "relays": 4,
+   "median_days_before": 56.8
+  },
+  "sensitive": {
+   "relays": 4,
+   "median_days_before": 133.3
+  },
+  "!suspend": {
+   "relays": 3,
+   "median_days_before": 7.6
+  },
+  "self-harm": {
+   "relays": 1,
+   "median_days_before": 147.1
+  },
+  "rumor": {
+   "relays": 1,
+   "median_days_before": 0.0
+  }
+ }
+}

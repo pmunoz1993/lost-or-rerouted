@@ -1,0 +1,37 @@
+{
+ "reasons": "'deactivated', 'not_found'",
+ "min_children": 20,
+ "min_late": 10,
+ "candidate_relays": {
+  "not_found": 12791,
+  "deactivated": 5472
+ },
+ "relays_busy_until_the_end": {
+  "deactivated": 2890,
+  "not_found": 8467
+ },
+ "reposts_through_them": 5392430,
+ "exit_month": {
+  "2025-06": 192,
+  "2025-07": 508,
+  "2025-08": 674,
+  "2025-09": 809,
+  "2025-10": 710,
+  "2025-11": 592,
+  "2025-12": 633,
+  "2026-01": 770,
+  "2026-02": 654,
+  "2026-03": 774,
+  "2026-04": 716,
+  "2026-05": 742,
+  "2026-06": 763,
+  "2026-07": 788,
+  "2026-08": 754,
+  "2026-09": 765,
+  "2026-10": 513
+ },
+ "pairs_with_min": 96115,
+ "receivers": 43058,
+ "receivers_new": 31330,
+ "reposts_of_new_receivers": 240668066
+}

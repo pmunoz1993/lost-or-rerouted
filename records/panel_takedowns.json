@@ -1,0 +1,144 @@
+{
+ "design": {
+  "def_weeks": [
+   -26,
+   -4
+  ],
+  "pre_weeks": [
+   -4,
+   0
+  ],
+  "post_weeks": [
+   0,
+   12
+  ],
+  "min_def": 10,
+  "k_alive": 3,
+  "k_later": 2,
+  "gap_later_weeks": 16,
+  "late_by_others": 0
+ },
+ "treated_events_by_month": {
+  "2025-07": 99,
+  "2025-08": 471,
+  "2025-09": 448,
+  "2025-10": 2138,
+  "2025-11": 706,
+  "2025-12": 1367,
+  "2026-01": 1687,
+  "2026-02": 1076,
+  "2026-03": 937,
+  "2026-04": 680,
+  "2026-05": 1177,
+  "2026-06": 1656,
+  "2026-07": 688
+ },
+ "placebo_events_by_month": {
+  "2025-08": 1058,
+  "2025-09": 1960,
+  "2025-10": 2430,
+  "2025-11": 2863,
+  "2025-12": 2834,
+  "2026-01": 3112,
+  "2026-02": 2764,
+  "2026-03": 2619,
+  "2026-04": 2506,
+  "2026-05": 2659,
+  "2026-06": 2242
+ },
+ "controls_considered": {
+  "L|alive": {
+   "n": 218302,
+   "there_12_weeks_later": 218302,
+   "and_busy": 218302
+  },
+  "L|takedown": {
+   "n": 9800,
+   "there_12_weeks_later": 4569,
+   "and_busy": 4569
+  },
+  "L|not_found": {
+   "n": 6638,
+   "there_12_weeks_later": 2110,
+   "and_busy": 2110
+  },
+  "L|deactivated": {
+   "n": 3365,
+   "there_12_weeks_later": 1893,
+   "and_busy": 1893
+  },
+  "L|unseen": {
+   "n": 235,
+   "there_12_weeks_later": 20,
+   "and_busy": 20
+  },
+  "L|unknown": {
+   "n": 49,
+   "there_12_weeks_later": 34,
+   "and_busy": 34
+  },
+  "T|alive": {
+   "n": 104025,
+   "there_12_weeks_later": 104025,
+   "and_busy": 104022
+  },
+  "T|takedown": {
+   "n": 7288,
+   "there_12_weeks_later": 1873,
+   "and_busy": 1873
+  },
+  "T|not_found": {
+   "n": 4770,
+   "there_12_weeks_later": 1217,
+   "and_busy": 1217
+  },
+  "T|deactivated": {
+   "n": 2074,
+   "there_12_weeks_later": 1095,
+   "and_busy": 1094
+  },
+  "T|unseen": {
+   "n": 174,
+   "there_12_weeks_later": 11,
+   "and_busy": 11
+  },
+  "T|unknown": {
+   "n": 44,
+   "there_12_weeks_later": 37,
+   "and_busy": 37
+  }
+ },
+ "events": {
+  "A": 37634,
+  "B": 76945,
+  "L": 27047,
+  "T": 13130
+ },
+ "controls_that_disappear_later": {
+  "A": 1595,
+  "B": 3125
+ },
+ "sources_by_state": {
+  "alive": 2822611,
+  "takedown": 126953,
+  "not_found": 67274,
+  "deactivated": 41230,
+  "unseen": 4950,
+  "unknown": 802
+ },
+ "sources_kept": 2277907,
+ "sources_shared_with_other_vanished_relay": 604394,
+ "rows": {
+  "events": 154756,
+  "ea": 2277907,
+  "eaw": 10917024,
+  "tot": 1381295,
+  "vf": 1945161
+ },
+ "events_with_kept_sources": {
+  "A": 35973,
+  "B": 74907,
+  "L": 26467,
+  "T": 12117
+ }
+}
